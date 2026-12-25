@@ -37,7 +37,7 @@ So: one IP for you (and family), never a shared proxy pool.
 
 ## IPv4 or IPv6
 
-A broker will only accept an IPv6 address if two things are true: its console lets you register IPv6, and its API host is reachable over IPv6. Zerodha and Upstox state in their docs that both IPv4 and IPv6 are supported. Angel One's SmartAPI team said only IPv4 is supported for now. For the others, check the console. TrueIP keeps a list of [which Indian brokers support IPv6](https://www.trueip.in/blog/which-indian-brokers-support-ipv6/?utm_source=github&utm_medium=guides) (as of July 2026; confirm with your broker).
+A broker will only accept an IPv6 address if two things are true: its console lets you register IPv6, and its API host is reachable over IPv6. Zerodha and Upstox state in their docs that both IPv4 and IPv6 are supported. Angel One's SmartAPI team [announced IPv6 support](https://smartapi.angelone.in/smartapi/forum/topic/5559/ipv6-support) in December 2026, on its newer API host, `apiconnect-v2.angelone.in`. For the others, check the console. TrueIP keeps a list of [which Indian brokers support IPv6](https://www.trueip.in/blog/which-indian-brokers-support-ipv6/?utm_source=github&utm_medium=guides) (as of July 2026; confirm with your broker).
 
 You can check the DNS side yourself. A host with no AAAA record cannot be reached from an IPv6-only address:
 
